@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:2:1-31:12
-INJECTED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:2:1-31:12
-INJECTED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:2:1-31:12
-INJECTED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:2:1-31:12
+ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:2:1-31:12
+INJECTED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:2:1-31:12
+INJECTED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:2:1-31:12
+INJECTED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:2:1-31:12
 MERGED from [com.google.android.gms:play-services-ads:25.6.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\433aabb6ad8ba0222d8d44b082693ad1\workspace\transformed\play-services-ads-25.6.0\AndroidManifest.xml:2:1-10:12
 MERGED from [com.google.android.gms:play-services-ads-api:25.6.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\17dd67093b5c383fe82d4018d01a39b8\workspace\transformed\play-services-ads-api-25.6.0\AndroidManifest.xml:2:1-101:12
 MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\afe417957b61c66f900e7165f88b7b44\workspace\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:17:1-27:12
@@ -81,23 +81,23 @@ MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\ciros\.gradle\cache
 MERGED from [androidx.sqlite:sqlite-framework:2.1.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\541d49bc9fac72603ca6d49520e1c601\workspace\transformed\sqlite-framework-2.1.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.sqlite:sqlite:2.1.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\0706cdcd14954e2e4a32fb12d75e01a4\workspace\transformed\sqlite-2.1.0\AndroidManifest.xml:17:1-24:12
 	package
-		INJECTED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml
 	android:versionName
-		INJECTED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml
 	android:versionCode
-		INJECTED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml
 	xmlns:android
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:2:11-69
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:2:11-69
 uses-permission#android.permission.INTERNET
-ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:4:5-67
+ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:4:5-67
 MERGED from [com.google.android.gms:play-services-ads-api:25.6.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\17dd67093b5c383fe82d4018d01a39b8\workspace\transformed\play-services-ads-api-25.6.0\AndroidManifest.xml:9:5-67
 MERGED from [com.google.android.gms:play-services-ads-api:25.6.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\17dd67093b5c383fe82d4018d01a39b8\workspace\transformed\play-services-ads-api-25.6.0\AndroidManifest.xml:9:5-67
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\ciros\.gradle\caches\9.3.1\transforms\6be321c737d3abae0bb1b9d4f8a63077\workspace\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:23:5-67
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\ciros\.gradle\caches\9.3.1\transforms\6be321c737d3abae0bb1b9d4f8a63077\workspace\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:23:5-67
 	android:name
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:4:22-64
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:4:22-64
 uses-permission#android.permission.ACCESS_NETWORK_STATE
-ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:5:5-79
+ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:5:5-79
 MERGED from [com.google.android.gms:play-services-ads-api:25.6.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\17dd67093b5c383fe82d4018d01a39b8\workspace\transformed\play-services-ads-api-25.6.0\AndroidManifest.xml:10:5-79
 MERGED from [com.google.android.gms:play-services-ads-api:25.6.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\17dd67093b5c383fe82d4018d01a39b8\workspace\transformed\play-services-ads-api-25.6.0\AndroidManifest.xml:10:5-79
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\ciros\.gradle\caches\9.3.1\transforms\6be321c737d3abae0bb1b9d4f8a63077\workspace\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:24:5-79
@@ -105,14 +105,14 @@ MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:
 MERGED from [androidx.work:work-runtime:2.7.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\3db47c2c4db215cb48504e6789618a3c\workspace\transformed\work-runtime-2.7.0\AndroidManifest.xml:26:5-79
 MERGED from [androidx.work:work-runtime:2.7.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\3db47c2c4db215cb48504e6789618a3c\workspace\transformed\work-runtime-2.7.0\AndroidManifest.xml:26:5-79
 	android:name
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:5:22-76
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:5:22-76
 uses-permission#android.permission.VIBRATE
-ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:6:5-66
+ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:6:5-66
 	android:name
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:6:22-63
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:6:22-63
 application
-ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:8:5-29:19
-INJECTED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:8:5-29:19
+ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:8:5-29:19
+INJECTED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:8:5-29:19
 MERGED from [com.google.android.gms:play-services-ads-api:25.6.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\17dd67093b5c383fe82d4018d01a39b8\workspace\transformed\play-services-ads-api-25.6.0\AndroidManifest.xml:55:5-99:19
 MERGED from [com.google.android.gms:play-services-ads-api:25.6.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\17dd67093b5c383fe82d4018d01a39b8\workspace\transformed\play-services-ads-api-25.6.0\AndroidManifest.xml:55:5-99:19
 MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\afe417957b61c66f900e7165f88b7b44\workspace\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
@@ -148,51 +148,51 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ciros\.gradle\cach
 MERGED from [androidx.room:room-runtime:2.2.5] C:\Users\ciros\.gradle\caches\9.3.1\transforms\0fdf4335718aa09f99e48958db30511c\workspace\transformed\room-runtime-2.2.5\AndroidManifest.xml:24:5-29:19
 MERGED from [androidx.room:room-runtime:2.2.5] C:\Users\ciros\.gradle\caches\9.3.1\transforms\0fdf4335718aa09f99e48958db30511c\workspace\transformed\room-runtime-2.2.5\AndroidManifest.xml:24:5-29:19
 	android:extractNativeLibs
-		INJECTED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.15.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\8584c2b2d3508cbf15fc410af61b5876\workspace\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:14:9-35
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:14:9-35
 	android:label
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:12:9-41
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:12:9-41
 	android:roundIcon
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:13:9-54
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:13:9-54
 	android:icon
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:11:9-43
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:11:9-43
 	android:allowBackup
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:10:9-35
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:10:9-35
 	android:theme
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:15:9-50
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:15:9-50
 	android:name
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:9:9-40
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:9:9-40
 meta-data#com.google.android.gms.ads.APPLICATION_ID
-ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:16:9-18:70
+ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:16:9-18:70
 	android:value
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:18:13-67
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:18:13-67
 	android:name
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:17:13-69
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:17:13-69
 activity#com.example.MainActivity
-ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:20:9-28:20
+ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:20:9-28:20
 	android:exported
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:22:13-36
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:22:13-36
 	android:theme
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:23:13-54
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:23:13-54
 	android:name
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:21:13-41
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:21:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:24:13-27:29
+ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:24:13-27:29
 action#android.intent.action.MAIN
-ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:25:17-69
+ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:25:17-69
 	android:name
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:25:25-66
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:25:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:26:17-77
+ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:26:17-77
 	android:name
-		ADDED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml:26:27-74
+		ADDED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml:26:27-74
 uses-sdk
-INJECTED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml
-INJECTED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml
 MERGED from [com.google.android.gms:play-services-ads:25.6.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\433aabb6ad8ba0222d8d44b082693ad1\workspace\transformed\play-services-ads-25.6.0\AndroidManifest.xml:6:5-8:52
 MERGED from [com.google.android.gms:play-services-ads:25.6.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\433aabb6ad8ba0222d8d44b082693ad1\workspace\transformed\play-services-ads-25.6.0\AndroidManifest.xml:6:5-8:52
 MERGED from [com.google.android.gms:play-services-ads-api:25.6.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\17dd67093b5c383fe82d4018d01a39b8\workspace\transformed\play-services-ads-api-25.6.0\AndroidManifest.xml:6:5-44
@@ -348,9 +348,9 @@ MERGED from [androidx.sqlite:sqlite:2.1.0] C:\Users\ciros\.gradle\caches\9.3.1\t
 	tools:overrideLibrary
 		ADDED from [com.google.android.gms:play-services-ads:25.6.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\433aabb6ad8ba0222d8d44b082693ad1\workspace\transformed\play-services-ads-25.6.0\AndroidManifest.xml:8:9-49
 	android:targetSdkVersion
-		INJECTED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from C:\Users\ciros\Documents\Projetos\jogodotigreAPP\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\ciros\Documents\Projetos\cirosouzatecno.github.io\app\src\main\AndroidManifest.xml
 uses-permission#com.google.android.gms.permission.AD_ID
 ADDED from [com.google.android.gms:play-services-ads-api:25.6.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\17dd67093b5c383fe82d4018d01a39b8\workspace\transformed\play-services-ads-api-25.6.0\AndroidManifest.xml:11:5-79
 MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\ciros\.gradle\caches\9.3.1\transforms\afe417957b61c66f900e7165f88b7b44\workspace\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:23:5-79
