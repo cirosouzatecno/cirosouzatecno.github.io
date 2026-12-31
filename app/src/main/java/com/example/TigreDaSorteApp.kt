@@ -39,11 +39,17 @@ class TigreDaSorteApp : Application(), Application.ActivityLifecycleCallbacks {
         ProcessLifecycleOwner.get().lifecycle.addObserver(processLifecycleObserver)
 
         appScope.launch {
-            MobileAds.initialize(this@TigreDaSorteApp) {
-                mobileAdsInitialized = true
-                appScope.launch(Dispatchers.Main) {
-                    appOpenAdManager.loadAd(this@TigreDaSorteApp)
+            try {
+                MobileAds.initialize(this@TigreDaSorteApp) {
+                    mobileAdsInitialized = true
+                    appScope.launch(Dispatchers.Main) {
+                        appOpenAdManager.loadAd(this@TigreDaSorteApp)
+                    }
                 }
+            } catch (e: Exception) {
+                // AdMob initialization failure must not block the game.
+                // App open ads simply won't be shown; the rest of the app works normally.
+                mobileAdsInitialized = false
             }
         }
     }
