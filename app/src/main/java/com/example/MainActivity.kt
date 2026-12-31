@@ -41,7 +41,15 @@ class MainActivity : ComponentActivity() {
                     TigreDaSorteScreen(
                         viewModel = gameViewModel,
                         showBannerAd = !showSplash,
-                        onExitApp = { finish() }
+                        onExitApp = { finish() },
+                        onAdRequired = {
+                            val app = application as? TigreDaSorteApp
+                            if (app != null) {
+                                app.showAppOpenAd(this@MainActivity) {
+                                    gameViewModel.adShown()
+                                }
+                            }
+                        }
                     )
 
                     AnimatedVisibility(

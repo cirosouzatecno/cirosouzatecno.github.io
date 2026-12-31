@@ -155,6 +155,16 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
     private var activeBrakeChannel: Channel<Unit>? = null
     private var activeShowcaseDismiss: CompletableDeferred<Unit>? = null
 
+    // Contador de rodadas concluídas para exibição de anúncio a cada 5 rodadas.
+    private var spinsSinceAd = 0
+    private val _shouldShowAd = MutableStateFlow(false)
+    val shouldShowAd: StateFlow<Boolean> = _shouldShowAd.asStateFlow()
+
+    /** Chame isso depois de exibir o anúncio para baixar o sinal. */
+    fun adShown() {
+        _shouldShowAd.value = false
+    }
+
     init {
         sound.muted = economy.state.value.muted
         haptics.enabled = economy.state.value.vibrationEnabled
@@ -494,6 +504,13 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
                     else -> 1150L
                 }
                 delay(holdMs)
+            }
+
+            // Conta a rodada concluída e dispara anúncio a cada 5 rodadas.
+            spinsSinceAd++
+            if (spinsSinceAd >= 5) {
+                spinsSinceAd = 0
+                _shouldShowAd.value = true
             }
 
             val exitNow = _uiState.value.exitRequested

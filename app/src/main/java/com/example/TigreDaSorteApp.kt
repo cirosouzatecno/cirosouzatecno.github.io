@@ -67,6 +67,14 @@ class TigreDaSorteApp : Application(), Application.ActivityLifecycleCallbacks {
         }
     }
 
+    /**
+     * Shows a preloaded App Open Ad if available, otherwise loads one and invokes [onComplete].
+     * Intended to be called from the Activity layer (e.g. every N spins).
+     */
+    fun showAppOpenAd(activity: Activity, onComplete: () -> Unit = {}) {
+        appOpenAdManager.showAdIfAvailable(activity, onComplete)
+    }
+
     override fun onActivityCreated(activity: Activity, savedInstanceState: Bundle?) = Unit
 
     override fun onActivityStarted(activity: Activity) {

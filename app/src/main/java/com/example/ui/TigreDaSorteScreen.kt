@@ -39,6 +39,10 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.minimumInteractiveComponentSize
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -76,14 +80,23 @@ import com.example.ui.theme.LocalTigreColors
 fun TigreDaSorteScreen(
     viewModel: GameViewModel,
     onExitApp: () -> Unit,
-    showBannerAd: Boolean = true
+    showBannerAd: Boolean = true,
+    onAdRequired: () -> Unit = {}
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
+    val showAd by viewModel.shouldShowAd.collectAsStateWithLifecycle()
     val colors = LocalTigreColors.current
 
     LaunchedEffect(state.shouldExitNow) {
         if (state.shouldExitNow) {
             onExitApp()
+        }
+    }
+
+    // Exibe anúncio quando o sinal for disparado (a cada 5 rodadas no ViewModel).
+    LaunchedEffect(showAd) {
+        if (showAd) {
+            onAdRequired()
         }
     }
 
@@ -199,16 +212,23 @@ fun TigreDaSorteScreen(
                                 onSetMaxBet = viewModel::setMaxBet,
                                 modifier = Modifier.fillMaxWidth()
                             )
-                            ResultsAndExtrasPanel(
-                                state = state,
-                                statusText = statusText,
-                                onToggleTurbo = viewModel::toggleTurbo,
-                                onCycleAuto = viewModel::cycleAutoSpin,
-                                onToggleMute = viewModel::toggleMute,
-                                onRefill = viewModel::onRefillClicked,
-                                onTigerClick = viewModel::onTigerImageClicked,
+                            AnimatedVisibility(
+                                visible = !state.spinning,
+                                enter = fadeIn(animationSpec = tween(200)),
+                                exit = fadeOut(animationSpec = tween(150)),
                                 modifier = Modifier.fillMaxWidth()
-                            )
+                            ) {
+                                ResultsAndExtrasPanel(
+                                    state = state,
+                                    statusText = statusText,
+                                    onToggleTurbo = viewModel::toggleTurbo,
+                                    onCycleAuto = viewModel::cycleAutoSpin,
+                                    onToggleMute = viewModel::toggleMute,
+                                    onRefill = viewModel::onRefillClicked,
+                                    onTigerClick = viewModel::onTigerImageClicked,
+                                    modifier = Modifier.fillMaxWidth()
+                                )
+                            }
                         }
                     }
                 } else {
@@ -238,16 +258,23 @@ fun TigreDaSorteScreen(
                         modifier = Modifier.fillMaxWidth()
                     )
 
-                    ResultsAndExtrasPanel(
-                        state = state,
-                        statusText = statusText,
-                        onToggleTurbo = viewModel::toggleTurbo,
-                        onCycleAuto = viewModel::cycleAutoSpin,
-                        onToggleMute = viewModel::toggleMute,
-                        onRefill = viewModel::onRefillClicked,
-                        onTigerClick = viewModel::onTigerImageClicked,
+                    AnimatedVisibility(
+                        visible = !state.spinning,
+                        enter = fadeIn(animationSpec = tween(200)),
+                        exit = fadeOut(animationSpec = tween(150)),
                         modifier = Modifier.fillMaxWidth()
-                    )
+                    ) {
+                        ResultsAndExtrasPanel(
+                            state = state,
+                            statusText = statusText,
+                            onToggleTurbo = viewModel::toggleTurbo,
+                            onCycleAuto = viewModel::cycleAutoSpin,
+                            onToggleMute = viewModel::toggleMute,
+                            onRefill = viewModel::onRefillClicked,
+                            onTigerClick = viewModel::onTigerImageClicked,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
                 }
 
                 Row(
