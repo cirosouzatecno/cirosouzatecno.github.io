@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.SlotLogicTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-31T04:34:06.847Z" hostname="NOTCIRO" time="0.107">
+  <properties/>
+  <testcase name="giroGratisPreservaComboSemQuebrarQuandoNaoPremia" classname="com.example.SlotLogicTest" time="0.041"/>
+  <testcase name="tresTigresEmLinhaAtivamDezVezesGrandeJackpotETresGirosGratis" classname="com.example.SlotLogicTest" time="0.001"/>
+  <testcase name="duasLinhasEmXAplicamBonusDeVinteECincoPorCento" classname="com.example.SlotLogicTest" time="0.018"/>
+  <testcase name="wildCompletaLinhaDeMoedas" classname="com.example.SlotLogicTest" time="0.0"/>
+  <testcase name="comboDeVitoriasConsecutivasEscalaAteDuasVezes" classname="com.example.SlotLogicTest" time="0.001"/>
+  <testcase name="cinematicaTurboDuraQuatroSegundosEParadaSimultanea" classname="com.example.SlotLogicTest" time="0.003"/>
+  <testcase name="freioImediatoCapturaExatamenteOsSimbolosVisiveisNaFita" classname="com.example.SlotLogicTest" time="0.004"/>
+  <testcase name="cinematicaNormalDuraEmMediaSeisSegundosEParadaEmCascata" classname="com.example.SlotLogicTest" time="0.016"/>
+  <testcase name="telaCheiaLingoteAplicaMultiLinhaCincoVezesEGrandeJackpot" classname="com.example.SlotLogicTest" time="0.001"/>
+  <testcase name="apostaLivreEDegrausAdaptativosRespeitamSaldoDisponivel" classname="com.example.SlotLogicTest" time="0.006"/>
+  <testcase name="fitaBalanceadaTemVinteEDuasPosicoesComDistribuicaoEsperada" classname="com.example.SlotLogicTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,6 @@
+{
+  "name": "Tigre da Sorte",
+  "description": "Jogo recreativo de carretéis 3x3 com créditos virtuais, 5 linhas de prêmio, símbolo Wild Tigre e Rodada da Sorte com giros grátis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
