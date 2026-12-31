@@ -49,6 +49,7 @@ string btn_spinning
 string btn_stop_all
 string btn_turbo_off
 string btn_turbo_on
+string btn_watch_ad_credits
 string cd_brand_mark
 string cd_decrease_bet
 string cd_edit_bet
@@ -60,6 +61,7 @@ string cd_symbol_format
 string cd_tap_tiger_free_spins
 string cd_tiger_banner
 string cd_tiger_victory
+string cd_watch_ad_credits
 string celebration_big_win
 string celebration_bonus_completed
 string celebration_bonus_unlocked
@@ -137,6 +139,7 @@ string stake_heading_bonus
 string stake_heading_default
 string stat_balance
 string stat_last_win
+string status_ad_reward_earned
 string status_big_win
 string status_bonus_completed
 string status_bonus_spin_win

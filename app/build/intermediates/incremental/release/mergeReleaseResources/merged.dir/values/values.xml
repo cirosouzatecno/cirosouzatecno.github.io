@@ -158,6 +158,7 @@
     <string name="btn_stop_all">Parar Tudo</string>
     <string name="btn_turbo_off">Turbo</string>
     <string name="btn_turbo_on">Turbo · 4s</string>
+    <string name="btn_watch_ad_credits">Ganhar +50 créditos · assistir anúncio</string>
     <string name="call_notification_answer_action">Answer</string>
     <string name="call_notification_answer_video_action">Video</string>
     <string name="call_notification_decline_action">Decline</string>
@@ -176,6 +177,7 @@
     <string name="cd_tap_tiger_free_spins">Toque no Tigre para ganhar 3 rodadas grátis</string>
     <string name="cd_tiger_banner">Ilustração do Tigre da Sorte</string>
     <string name="cd_tiger_victory">Tigre celebrando a vitória</string>
+    <string name="cd_watch_ad_credits">Assistir anúncio para ganhar créditos</string>
     <string name="celebration_big_win">GRANDE VITÓRIA</string>
     <string name="celebration_bonus_completed">BÔNUS CONCLUÍDO</string>
     <string name="celebration_bonus_unlocked">BÔNUS LIBERADO</string>
@@ -391,6 +393,7 @@
     <string name="state_empty">Empty</string>
     <string name="state_off">Off</string>
     <string name="state_on">On</string>
+    <string name="status_ad_reward_earned">+%1$d créditos adicionados ao saldo.</string>
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="status_big_win">Grande vitória: +%1$d</string>
     <string name="status_bonus_completed">Bônus concluído · +%1$d créditos</string>
@@ -558,23 +561,14 @@
         <attr format="reference" name="fontProviderCerts"/>
         
         <attr name="fontProviderFetchStrategy">
-            <!-- The blocking font fetch works as follows.
-              First, check the local cache, then if the requested font is not cached, request the
-              font from the provider and wait until it is finished.  You can change the length of
-              the timeout by modifying fontProviderFetchTimeout.  If the timeout happens, the
-              default typeface will be used instead. -->
+            
             <enum name="blocking" value="0"/>
-            <!-- The async font fetch works as follows.
-              First, check the local cache, then if the requested font is not cached, trigger a
-              request the font and continue with layout inflation. Once the font fetch succeeds, the
-              target text view will be refreshed with the downloaded font data. The
-              fontProviderFetchTimeout will be ignored if async loading is specified. -->
+            
             <enum name="async" value="1"/>
         </attr>
         
         <attr format="integer" name="fontProviderFetchTimeout">
-            <!-- A special value for the timeout. In this case, the blocking font fetching will not
-              timeout and wait until a reply is received from the font provider. -->
+            
             <enum name="forever" value="-1"/>
         </attr>
         
