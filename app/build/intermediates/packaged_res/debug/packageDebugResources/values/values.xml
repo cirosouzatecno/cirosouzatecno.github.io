@@ -31,6 +31,7 @@
     <string name="btn_stop_all">Parar Tudo</string>
     <string name="btn_turbo_off">Turbo</string>
     <string name="btn_turbo_on">Turbo · 4s</string>
+    <string name="btn_watch_ad_credits">Ganhar +50 créditos · assistir anúncio</string>
     <string name="cd_brand_mark">Marca Tigre da Sorte</string>
     <string name="cd_decrease_bet">Diminuir aposta</string>
     <string name="cd_edit_bet">Digitar valor da aposta</string>
@@ -42,6 +43,7 @@
     <string name="cd_tap_tiger_free_spins">Toque no Tigre para ganhar 3 rodadas grátis</string>
     <string name="cd_tiger_banner">Ilustração do Tigre da Sorte</string>
     <string name="cd_tiger_victory">Tigre celebrando a vitória</string>
+    <string name="cd_watch_ad_credits">Assistir anúncio para ganhar créditos</string>
     <string name="celebration_big_win">GRANDE VITÓRIA</string>
     <string name="celebration_bonus_completed">BÔNUS CONCLUÍDO</string>
     <string name="celebration_bonus_unlocked">BÔNUS LIBERADO</string>
@@ -119,6 +121,7 @@
     <string name="stake_heading_default">Aposta por giro</string>
     <string name="stat_balance">Saldo</string>
     <string name="stat_last_win">Último ganho</string>
+    <string name="status_ad_reward_earned">+%1$d créditos adicionados ao saldo.</string>
     <string name="status_big_win">Grande vitória: +%1$d</string>
     <string name="status_bonus_completed">Bônus concluído · +%1$d créditos</string>
     <string name="status_bonus_spin_win">Giro bônus: +%1$d · %2$s</string>

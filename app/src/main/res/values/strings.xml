@@ -95,6 +95,9 @@
     <string name="btn_sound_off">Som desligado</string>
     <string name="btn_refill_available">Receber 50 créditos grátis</string>
     <string name="btn_refill_claimed">Bônus diário recebido</string>
+    <string name="btn_watch_ad_credits">Ganhar +50 créditos · assistir anúncio</string>
+    <string name="status_ad_reward_earned">+%1$d créditos adicionados ao saldo.</string>
+    <string name="cd_watch_ad_credits">Assistir anúncio para ganhar créditos</string>
 
     <string name="custom_bet_title">Definir aposta livre</string>
     <string name="custom_bet_available_label">Saldo disponível</string>

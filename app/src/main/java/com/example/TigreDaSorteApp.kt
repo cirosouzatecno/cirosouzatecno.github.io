@@ -7,6 +7,7 @@ import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.ProcessLifecycleOwner
 import com.example.ads.AppOpenAdManager
+import com.example.ads.RewardedAdManager
 import com.google.android.gms.ads.AdActivity
 import com.google.android.gms.ads.MobileAds
 import kotlinx.coroutines.CoroutineScope
@@ -18,6 +19,7 @@ class TigreDaSorteApp : Application(), Application.ActivityLifecycleCallbacks {
 
     private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val appOpenAdManager = AppOpenAdManager()
+    private val rewardedAdManager = RewardedAdManager()
 
     private var currentActivity: Activity? = null
     private var initialSplashCompleted: Boolean = false
@@ -44,6 +46,7 @@ class TigreDaSorteApp : Application(), Application.ActivityLifecycleCallbacks {
                     mobileAdsInitialized = true
                     appScope.launch(Dispatchers.Main) {
                         appOpenAdManager.loadAd(this@TigreDaSorteApp)
+                            rewardedAdManager.loadAd(this@TigreDaSorteApp)
                     }
                 }
             } catch (e: Exception) {
@@ -73,6 +76,18 @@ class TigreDaSorteApp : Application(), Application.ActivityLifecycleCallbacks {
      */
     fun showAppOpenAd(activity: Activity, onComplete: () -> Unit = {}) {
         appOpenAdManager.showAdIfAvailable(activity, onComplete)
+    }
+
+    /**
+     * Exibe o anúncio premiado (rewarded). A recompensa só é entregue via [onUserEarnedReward]
+     * depois que o usuário assiste o anúncio até o final.
+     */
+    fun showRewardedAd(
+        activity: Activity,
+        onUserEarnedReward: (Int) -> Unit,
+        onComplete: () -> Unit = {}
+    ) {
+        rewardedAdManager.showAd(activity, onUserEarnedReward, onComplete)
     }
 
     override fun onActivityCreated(activity: Activity, savedInstanceState: Bundle?) = Unit

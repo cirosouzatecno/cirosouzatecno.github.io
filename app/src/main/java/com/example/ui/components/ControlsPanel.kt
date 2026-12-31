@@ -35,6 +35,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.VolumeOff
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.AddCircle
 import androidx.compose.material.icons.filled.Autorenew
 import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.CardGiftcard
@@ -240,6 +241,7 @@ fun ResultsAndExtrasPanel(
     onToggleMute: () -> Unit,
     onRefill: () -> Unit,
     onTigerClick: () -> Unit,
+    onWatchRewardedAd: (() -> Unit)? = null,
     modifier: Modifier = Modifier
 ) {
     val colors = LocalTigreColors.current
@@ -370,7 +372,43 @@ fun ResultsAndExtrasPanel(
                 )
             }
 
-            SpinResultCard(
+                            onWatchRewardedAd?.let { onWatchRewardedAd ->
+                    Button(
+                        onClick = onWatchRewardedAd,
+                        enabled = !state.spinning && !state.isBonusActive,
+                        shape = RoundedCornerShape(12.dp),
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = colors.raised,
+                            contentColor = colors.paper,
+                            disabledContainerColor = colors.disabledSurface,
+                            disabledContentColor = colors.mutedInk
+                        ),
+                        border = BorderStroke(1.dp, colors.border),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(min = 48.dp)
+                            .testTag("watch_ad_credits_button")
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Icon(
+                                imageVector = Icons.Filled.AddCircle,
+                                contentDescription = null,
+                                modifier = Modifier.size(18.dp)
+                            )
+                            Spacer(modifier = Modifier.width(8.dp))
+                            Text(
+                                text = stringResource(R.string.btn_watch_ad_credits),
+                                style = MaterialTheme.typography.labelLarge,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        }
+                    }
+                }
+SpinResultCard(
                 state = state,
                 modifier = Modifier.fillMaxWidth().padding(top = 8.dp)
             )

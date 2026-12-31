@@ -47,6 +47,7 @@ int string btn_spinning 0x0
 int string btn_stop_all 0x0
 int string btn_turbo_off 0x0
 int string btn_turbo_on 0x0
+int string btn_watch_ad_credits 0x0
 int string cd_brand_mark 0x0
 int string cd_decrease_bet 0x0
 int string cd_edit_bet 0x0
@@ -58,6 +59,7 @@ int string cd_symbol_format 0x0
 int string cd_tap_tiger_free_spins 0x0
 int string cd_tiger_banner 0x0
 int string cd_tiger_victory 0x0
+int string cd_watch_ad_credits 0x0
 int string celebration_big_win 0x0
 int string celebration_bonus_completed 0x0
 int string celebration_bonus_unlocked 0x0
@@ -135,6 +137,7 @@ int string stake_heading_bonus 0x0
 int string stake_heading_default 0x0
 int string stat_balance 0x0
 int string stat_last_win 0x0
+int string status_ad_reward_earned 0x0
 int string status_big_win 0x0
 int string status_bonus_completed 0x0
 int string status_bonus_spin_win 0x0

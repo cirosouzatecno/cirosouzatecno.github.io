@@ -49,6 +49,9 @@ class MainActivity : ComponentActivity() {
                                     gameViewModel.adShown()
                                 }
                             }
+                        },
+                        onWatchRewardedAd = {
+                            gameViewModel.watchRewardedAdForCredits(this@MainActivity)
                         }
                     )
 

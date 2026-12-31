@@ -30,7 +30,7 @@ data class EconomySnapshot(
         get() = SlotLogic.comboMultiplierForStreak(winStreak)
 
     companion object {
-        const val INITIAL_BALANCE = 50
+        const val INITIAL_BALANCE = 0
         const val MIN_BET = 1
         const val INITIAL_JACKPOT_POOL = 250
     }
@@ -216,6 +216,23 @@ class EconomyManager(
             .putInt(BET_KEY, selectedBet)
             .putString(DAILY_BONUS_KEY, dateProvider())
             .apply()
+        emitState()
+        return true
+    }
+
+    /**
+     * Adiciona créditos ao saldo (ex: recompensa de anúncio assistido),
+     * persiste e notifica a UI. Aceita apenas valores positivos.
+     */
+    fun addCredits(amount: Int): Boolean {
+        if (amount <= 0) {
+            emitState()
+            return false
+        }
+
+        balance += amount
+        prefs.edit().putInt(BALANCE_KEY, balance).apply()
+        adjustBetToBalanceInternal()
         emitState()
         return true
     }

@@ -1,5 +1,6 @@
 package com.example.ui
 
+import android.app.Activity
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -57,6 +58,7 @@ import androidx.compose.ui.input.key.key
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -81,11 +83,13 @@ fun TigreDaSorteScreen(
     viewModel: GameViewModel,
     onExitApp: () -> Unit,
     showBannerAd: Boolean = true,
-    onAdRequired: () -> Unit = {}
+    onAdRequired: () -> Unit = {},
+    onWatchRewardedAd: () -> Unit = {}
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     val showAd by viewModel.shouldShowAd.collectAsStateWithLifecycle()
     val colors = LocalTigreColors.current
+    val activity = LocalContext.current as? Activity
 
     LaunchedEffect(state.shouldExitNow) {
         if (state.shouldExitNow) {
@@ -152,16 +156,18 @@ fun TigreDaSorteScreen(
                 340.dp
             } else {
                 // Keep header + HUD + 3x3 reels + balance/bet + Girar/Parar visible together
-                (maxHeight * 0.35f).coerceIn(212.dp, 272.dp)
+                (maxHeight * 0.33f).coerceIn(180.dp, 250.dp)
             }
 
             Column(
                 modifier = Modifier
                     .fillMaxSize()
                     .widthIn(max = if (isWide) 1180.dp else 560.dp)
+                    // Sem barra de rolagem visível: o conteúdo cabe na tela e, em telas muito
+                    // pequenas, continua roçável por gesto sem mostrar a barra.
                     .verticalScroll(rememberScrollState())
-                    .padding(horizontal = 14.dp, vertical = 10.dp),
-                verticalArrangement = Arrangement.spacedBy(10.dp)
+                    .padding(horizontal = 14.dp, vertical = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 GameHeader(
                     isWide = isWide,
@@ -226,6 +232,9 @@ fun TigreDaSorteScreen(
                                     onToggleMute = viewModel::toggleMute,
                                     onRefill = viewModel::onRefillClicked,
                                     onTigerClick = viewModel::onTigerImageClicked,
+                                    onWatchRewardedAd = {
+                                        activity?.let { viewModel.watchRewardedAdForCredits(it) }
+                                    },
                                     modifier = Modifier.fillMaxWidth()
                                 )
                             }
@@ -570,5 +579,8 @@ private fun resolveStatusText(message: StatusMessage): String = when (message) {
     is StatusMessage.ZeroBalanceTigerSpinsClaimed -> stringResource(
         R.string.status_zero_balance_tiger_claimed,
         freeSpinsLabel(message.spinsAwarded)
+    )
+    is StatusMessage.RewardedAdCredits -> stringResource(
+        R.string.status_ad_reward_earned, message.credits
     )
 }

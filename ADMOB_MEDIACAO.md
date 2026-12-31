@@ -10,6 +10,7 @@ Use estes valores ao mapear os blocos de anúncios do app **Tigre da Sorte** na 
 | ID do app na AdMob | `ca-app-pub-8451606340225228~1296987255` |
 | ID do bloco — Banner | `ca-app-pub-8451606340225228/2499076640` |
 | ID do bloco — Abertura do app (App Open) | `ca-app-pub-8451606340225228/2883676294` |
+| ID do bloco — Recompensado (Rewarded) | `ca-app-pub-8451606340225228/2313876836` |
 
 ## Como configurar na mediação
 
@@ -26,6 +27,7 @@ Os IDs estão centralizados em `app/src/main/java/com/example/ads/AdMobConfig.kt
 - `AdMobConfig.APP_ID` → `AndroidManifest.xml` (`com.google.android.gms.ads.APPLICATION_ID`)
 - `AdMobConfig.PROD_BANNER_AD_UNIT_ID` → usado em release builds (`AdMobBanner`)
 - `AdMobConfig.PROD_APP_OPEN_AD_UNIT_ID` → usado em release builds (`AppOpenAdManager`)
+- `AdMobConfig.PROD_REWARDED_AD_UNIT_ID` → usado no fluxo "Ganhar +50 créditos" (`RewardedAdManager`): o saldo só é creditado após o usuário assistir o anúncio até o final, via callback de recompensa do AdMob.
 - Em debug builds, o app usa automaticamente os IDs de teste do Google para evitar tráfego inválido.
 
 ## Arquivo `app-ads.txt`

@@ -1,5 +1,6 @@
 package com.example.ui
 
+import android.app.Activity
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
@@ -10,6 +11,7 @@ import com.example.core.PaylineResult
 import com.example.core.ReelSpinMotion
 import com.example.core.SlotLogic
 import com.example.core.SpinResult
+import com.example.TigreDaSorteApp
 import com.example.core.SymbolType
 import com.example.economy.EconomyManager
 import com.example.economy.EconomySnapshot
@@ -57,6 +59,7 @@ sealed interface StatusMessage {
     data object RefillAlreadyUsed : StatusMessage
     data object ZeroBalanceHint : StatusMessage
     data class ZeroBalanceTigerSpinsClaimed(val spinsAwarded: Int) : StatusMessage
+    data class RewardedAdCredits(val credits: Int) : StatusMessage
 }
 
 enum class CelebrationKind {
@@ -823,6 +826,29 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
                 )
             }
         }
+    }
+
+    fun watchRewardedAdForCredits(activity: Activity) {
+        val current = _uiState.value
+        if (current.spinning || current.isBonusActive || current.activeOverlay != null) return
+
+        val app = getApplication() as? TigreDaSorteApp ?: return
+        app.showRewardedAd(
+            activity = activity,
+            onUserEarnedReward = { amount ->
+                if (economy.addCredits(amount)) {
+                    sound.playBonus()
+                    haptics.vibrateBonus()
+                    _uiState.update {
+                        it.copy(
+                            statusMessage = StatusMessage.RewardedAdCredits(amount),
+                            statusTone = StatusTone.Mint
+                        )
+                    }
+                }
+            },
+            onComplete = {}
+        )
     }
 
     fun openOverlay(overlay: GameOverlay) {
